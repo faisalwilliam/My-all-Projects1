@@ -120,7 +120,7 @@ public:
     }
     };
     // Huvudfunktion där programmet startar exekvering
-    int main() {
+    int main_old() {
    
         cout << "\n";
         // Välkomstmeddelande och menyuppmaning
